@@ -1,11 +1,14 @@
+![KubeSprint Labs](assets/kubernetes-certs-labs-banner-animated-2560x640.png)
 
-**Hands-on Cloud Native & Kubernetes certification labs (CKA, CKS & more).**  
+
+[![Exam version](https://img.shields.io/badge/exam-v1.37-FF5A2B?labelColor=14181C)](https://kubernetes.io/)
+[![CKA track](https://img.shields.io/badge/track-CKA-FF5A2B?labelColor=14181C)](#priority-track-cka-certified-kubernetes-administrator)
+[![CKS track](https://img.shields.io/badge/track-CKS-FF5A2B?labelColor=14181C)](#security-track-cks-certified-kubernetes-security-specialist)
+[![License: MIT](https://img.shields.io/badge/license-MIT-E9ECEE?labelColor=14181C)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-E9ECEE?labelColor=14181C)](.github/ISSUE_TEMPLATE/)
+
+
 Practice real-world troubleshooting, Gateway API, RBAC, Pod Security Standards, Supply Chain &amp; Runtime security and more. Plus clean YAML references and exam cheatsheets - built to grow across the CNCF ecosystem.
-
-[![Kubernetes](https://img.shields.io/badge/Kubernetes-v1.38-326CE5?logo=kubernetes&logoColor=white)](https://kubernetes.io/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](.github/ISSUE_TEMPLATE/)
-[![Tracks](https://img.shields.io/badge/Tracks-CKA%20%7C%20CKS%20%7C%20More-orange)](#target-skills--certification-roadmap)
 
 [⚡ Quick Start](#-quick-start-2-minute-local-multi-node-cluster) ·
 [CKA Track](#priority-track-cka-certified-kubernetes-administrator) ·
