@@ -1,5 +1,8 @@
-![KubeSprint Labs](assets/kubernetes-certs-labs-banner-animated-2560x640.png)
+![Kubernetes Certs Labs. Break and fix labs for CKA and CKS](assets/kubernetes-certs-labs-banner-animated-2560x640.png)
 
+# k8s-cert-labs
+
+**Break it. Fix it. Pass it.**
 
 [![Exam version](https://img.shields.io/badge/exam-v1.37-FF5A2B?labelColor=14181C)](https://kubernetes.io/)
 [![CKA track](https://img.shields.io/badge/track-CKA-FF5A2B?labelColor=14181C)](#priority-track-cka-certified-kubernetes-administrator)
@@ -104,11 +107,11 @@ kind v0.33.0 go1.2x.x linux/amd64   # (or darwin/arm64 on Apple Silicon)
 
 ### 2. Clone & Boot Your Cluster
 ```bash
-git clone https://github.com/KubeSprint/k8s-cert-labs.git
+git clone https://github.com/KubeSprintLabs/k8s-cert-labs.git
 cd k8s-cert-labs
 
 # Create a 3-node cluster (1 control-plane + 2 workers)
-kind create cluster --name KubeSprint --config 00-setup/kind-cluster-config.yaml
+kind create cluster --name kubesprint --config 00-setup/kind-cluster-config.yaml
 
 # Verify all nodes are Ready
 kubectl get nodes -o wide
@@ -123,7 +126,7 @@ export do="--dry-run=client -o yaml"
 
 ### 4. Cleanup
 ```bash
-kind delete cluster --name KubeSprint
+kind delete cluster --name kubesprint
 ```
 
 ---
@@ -162,11 +165,11 @@ Aligned with the latest CNCF curriculum updates, giving **first priority to newl
 
 | Domain | Weight | Target Skills & Priority Focus |
 | :--- | :---: | :--- |
-| **Troubleshooting** | **30–31%** | 🔥 *Top Priority:* Multi-component failures, `CrashLoopBackOff`, `ImagePullBackOff`, DNS/networking debugging, Metrics Server & CRI log access |
+| **Troubleshooting** | **30%** | *Top Priority:* Multi-component failures, `CrashLoopBackOff`, `ImagePullBackOff`, DNS/networking debugging, Metrics Server & CRI log access |
 | **Cluster Architecture, Install & Config** | **25%** | `kubeadm` setup & upgrades, `etcd` backup/restore, **Advanced RBAC**, **Pod Security Standards (PSS)** |
-| **Services & Networking** | **20–22%** | 🔥 *New Field Priority:* **Gateway API** (`GatewayClass`, `Gateway`, `HTTPRoute`), Ingress, Services, CoreDNS, NetworkPolicies |
-| **Workloads & Scheduling** | **12–15%** | Deployments, StatefulSets, DaemonSets, Jobs, HPA, PDB, requests/limits, node affinity, taints & tolerations |
-| **Storage** | **10%** | 🔥 *Enhanced Focus:* **Custom StorageClasses & Dynamic Provisioning**, PV/PVC binding modes, volume troubleshooting |
+| **Services & Networking** | **20%** | *New Field Priority:* **Gateway API** (`GatewayClass`, `Gateway`, `HTTPRoute`), Ingress, Services, CoreDNS, NetworkPolicies |
+| **Workloads & Scheduling** | **15%** | Deployments, StatefulSets, DaemonSets, Jobs, HPA, PDB, requests/limits, node affinity, taints & tolerations |
+| **Storage** | **10%** | *Enhanced Focus:* **Custom StorageClasses & Dynamic Provisioning**, PV/PVC binding modes, volume troubleshooting |
 
 ### Security Track: CKS (Certified Kubernetes Security Specialist)
 
@@ -217,3 +220,7 @@ Found a broken manifest, a typo, or a real-world Kubernetes outage you'd like to
 - **Submit a fix or lab:** Fork the repo, add your scenario following the 3-file anatomy, and open a Pull Request.
 
 **License:** This project is licensed under the [MIT License](LICENSE).
+
+---
+
+Independent project. Not affiliated with or endorsed by The Linux Foundation or CNCF. Kubernetes is a registered trademark of The Linux Foundation.
