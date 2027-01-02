@@ -1,9 +1,5 @@
 ![Kubernetes Certs Labs. Break and fix labs for CKA and CKS](assets/kubernetes-certs-labs-banner-animated-2560x640.png)
 
-# k8s-cert-labs
-
-**Break it. Fix it. Pass it.**
-
 [![Exam version](https://img.shields.io/badge/exam-v1.37-FF5A2B?labelColor=14181C)](https://kubernetes.io/)
 [![CKA track](https://img.shields.io/badge/track-CKA-FF5A2B?labelColor=14181C)](#priority-track-cka-certified-kubernetes-administrator)
 [![CKS track](https://img.shields.io/badge/track-CKS-FF5A2B?labelColor=14181C)](#security-track-cks-certified-kubernetes-security-specialist)
